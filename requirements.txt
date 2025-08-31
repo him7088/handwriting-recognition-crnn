@@ -1,0 +1,25 @@
+
+
+### \#\# Final `requirements.txt` Content
+
+```
+# Core ML and Data Handling
+torch
+torchvision
+pandas
+opencv-python
+Pillow
+
+# Training and Metrics
+jiwer
+tqdm
+
+# Web Application
+Flask
+
+# Post-processing and Utilities
+pyspellchecker
+language-tool-python
+torchview
+matplotlib
+```

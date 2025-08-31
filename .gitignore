@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment folder (e.g., venv/)
+venv/
+env/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Large data and model files
+# We will handle models with Git LFS, but we want to ignore the dataset
+/data/
+
+# Uploads folder from the Flask app
+/static/uploads/

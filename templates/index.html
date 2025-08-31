@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Handwriting to Text</title>
+</head>
+<body>
+    <h2>Upload Handwritten Image</h2>
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="image" required>
+        <input type="submit" value="Upload and Predict">
+      </form>
+
+    {% if image_url %}
+        <h3>Uploaded Image:</h3>
+        <img src="{{ image_url }}" width="400"><br>
+    {% endif %}
+
+    {% if prediction %}
+        <h3>Predicted Text:</h3>
+        <p>{{ prediction }}</p>
+    {% endif %}
+</body>
+</html>
